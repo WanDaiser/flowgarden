@@ -12,7 +12,10 @@ export const site = {
   /** [DOLDUR] Boş bırakılırsa iletişim panelinde gösterilmez. */
   contactEmail: 'wandaisergames@gmail.com',
   /** [DOLDUR] Örn: { label: 'X / Twitter', url: 'https://x.com/...' } */
-  socials: [] as { label: string; url: string }[],
+  socials: [
+    { label: 'Instagram · Glow Garden', url: 'https://www.instagram.com/glowgardenwd/' },
+    { label: 'Threads · Glow Garden', url: 'https://www.threads.com/@glowgardenwd' },
+  ] as { label: string; url: string }[],
 } as const;
 
 /**
